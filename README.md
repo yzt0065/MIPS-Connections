@@ -1,4 +1,4 @@
-# MIPS Connections
+# MIPS Connections (Final group project for Auburn's COMP3350 (2026 Fall Project 11)
 
 This project implements the New York Times [Connections](https://www.nytimes.com/games/connections) game in MIPS assembly language. It is intended to be run in the [MARS Simulator](https://dpetersanderson.github.io/).
 
